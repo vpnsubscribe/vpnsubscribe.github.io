@@ -1,4 +1,4 @@
-# VPN订阅 | 11月22日22.5M/S|免费V2ray节点/Singbox节点/SSR节点/Shadowrocket节点/Clash节点订阅节点分享  更新时间 2026-11-22 07:57:55
+# VPN订阅 | 12月1日18.4M/S|免费V2ray节点/Clash节点/SSR节点/Shadowrocket节点/Singbox节点订阅节点分享  更新时间 2026-12-01 10:48:12
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://vpnsubscribe.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://vpnsubscribe.github.io/uploads/2026/11/0-20261122.yaml
-- https://vpnsubscribe.github.io/uploads/2026/11/1-20261122.yaml
-- https://vpnsubscribe.github.io/uploads/2026/11/2-20261122.yaml
-- https://vpnsubscribe.github.io/uploads/2026/11/3-20261122.yaml
-- https://vpnsubscribe.github.io/uploads/2026/11/4-20261122.yaml
+- https://vpnsubscribe.github.io/uploads/2026/12/0-20261201.yaml
+- https://vpnsubscribe.github.io/uploads/2026/12/1-20261201.yaml
+- https://vpnsubscribe.github.io/uploads/2026/12/2-20261201.yaml
+- https://vpnsubscribe.github.io/uploads/2026/12/3-20261201.yaml
+- https://vpnsubscribe.github.io/uploads/2026/12/4-20261201.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://vpnsubscribe.github.io/uploads/2026/11/0-20261122.txt
-- https://vpnsubscribe.github.io/uploads/2026/11/1-20261122.txt
-- https://vpnsubscribe.github.io/uploads/2026/11/2-20261122.txt
-- https://vpnsubscribe.github.io/uploads/2026/11/3-20261122.txt
-- https://vpnsubscribe.github.io/uploads/2026/11/4-20261122.txt
+- https://vpnsubscribe.github.io/uploads/2026/12/0-20261201.txt
+- https://vpnsubscribe.github.io/uploads/2026/12/1-20261201.txt
+- https://vpnsubscribe.github.io/uploads/2026/12/2-20261201.txt
+- https://vpnsubscribe.github.io/uploads/2026/12/3-20261201.txt
+- https://vpnsubscribe.github.io/uploads/2026/12/4-20261201.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://vpnsubscribe.github.io/uploads/2026/11/20261122.json
+- https://vpnsubscribe.github.io/uploads/2026/12/20261201.json
 
 ## 更多Clash节点订阅 ：
 
